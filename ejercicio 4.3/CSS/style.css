@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+
+body{
+background-color: rgb(129, 235, 129);
+
+}
+
+.comprobar{
+
+text-align: center;
+font-weight: 700;
+margin-top: 250px;
+
+}
+
+.nota{
+font-size: 30px;
+
+}
+
+.caca{
+font-size: 30px;
+font-weight: 400;
+
+}
+
+#output{
+color: blueviolet;
+background-color: rgb(216, 120, 120);
+padding: 5px;
+margin-inline: 740px;
+}
